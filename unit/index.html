@@ -216,6 +216,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 /* ── 4. 평면도 ── */
 .plan-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,2.4vw,28px);margin-top:clamp(28px,4vw,40px)}
 .plan-two h3{margin-bottom:12px}
+.page .sec[id]{scroll-margin-top:calc(var(--nav) + 62px)}
+.pgnav{position:sticky;top:var(--nav);z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.pgnav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.pgnav .wrap::-webkit-scrollbar{display:none}
+.pgnav a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--char);font-size:15px;font-weight:600;text-decoration:none;transition:background-color .2s,border-color .2s,color .2s,transform .15s}
+.pgnav a:hover{border-color:var(--char)}
+.pgnav a:focus-visible{outline:2px solid var(--orange-d);outline-offset:2px}
+.pgnav a:active{transform:scale(.97)}
+.pgnav a.hl{background:var(--orange-d);border-color:var(--orange-d);color:#fff}
+.pgnav a.hl:hover{background:var(--char);border-color:var(--char)}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(28px,4vw,40px)}
 .tab{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--char);font:inherit;font-family:var(--num);font-weight:500;font-size:16px;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s,transform .15s}
 .tab:hover{border-color:var(--char)}
@@ -415,7 +425,10 @@ footer .f-logo i{display:inline-block;width:.26em;height:.26em;border-radius:50%
   <p class="lead">8개동 623세대 단지배치도와 동·호 배치, 전용 84~111㎡ 10개 타입(84A·84B·84D·94AT·94BT·94DT·101A·101B·111AT·111BT) 평면도와 면적, E-모델하우스 VR 안내.</p>
   <nav class="sub-nav" aria-label="평택 고덕 우미 린 더 프리미어 안내"><a href="/location/">입지환경</a><a href="/premium/">프리미엄</a><a href="/unit/" aria-current="page">단지배치·평면도</a><a href="/guide/">분양안내·자주 묻는 질문</a><a href="/contact/">견본주택·방문예약</a></nav>
 </div></div>
-  <div class="sec">
+  <nav class="pgnav" aria-label="단지배치·평면도 바로가기"><div class="wrap">
+    <a href="#siteplan">단지배치도</a><a href="#plans">10개 타입 평면도</a><a href="#vr" class="hl">E-모델하우스·VR</a>
+  </div></nav>
+  <div class="sec" id="siteplan">
     <div class="wrap">
       <p class="label">Site Plan</p>
       <h2 class="h2 reveal">단지배치도와<br><em>동·호 배치</em></h2>
@@ -427,7 +440,7 @@ footer .f-logo i{display:inline-block;width:.26em;height:.26em;border-radius:50%
     </div>
   </div>
 
-  <div class="sec tint">
+  <div class="sec tint" id="plans">
     <div class="wrap">
       <p class="label">Unit Plan</p>
       <h2 class="h2 reveal">전용 84~111㎡<br><em>10개 타입 평면도</em></h2>
@@ -610,7 +623,7 @@ footer .f-logo i{display:inline-block;width:.26em;height:.26em;border-radius:50%
       <span>휴대전화 <a href="tel:010-4257-6655">010-4257-6655</a></span> ·
       <a href="/privacy.html">개인정보 처리방침</a>
     </div>
-    <nav class="ftr-links" aria-label="평택 고덕 우미 린 더 프리미어 안내">현장 안내 — <a href="/location/">입지환경</a> · <a href="/premium/">프리미엄</a> · <a href="/unit/">단지배치·평면도</a> · <a href="/guide/">분양안내·자주 묻는 질문</a> · <a href="/contact/">견본주택·방문예약</a></nav>
+    <nav class="ftr-links" aria-label="평택 고덕 우미 린 더 프리미어 안내">현장 안내 — <a href="/location/">입지환경</a> · <a href="/premium/">프리미엄</a> · <a href="/premium/#community">커뮤니티</a> · <a href="/unit/">단지배치·평면도</a> · <a href="/unit/#vr">E-모델하우스·VR</a> ·<a href="/guide/">분양안내·자주 묻는 질문</a> · <a href="/contact/">견본주택·방문예약</a></nav>
     <p class="ftr-cr">© 2026 더 타임즈 플레이스. 평택 고덕 우미 린 더 프리미어 분양 안내.</p>
   </div>
 </footer>
@@ -652,15 +665,23 @@ footer .f-logo i{display:inline-block;width:.26em;height:.26em;border-radius:50%
     moveDot();
   }
   function go(id, jump){
-    if (PAGES.indexOf(id) < 0 || !$('#p-'+id)) return false;
+    var pid = id, target = null;
+    if (PAGES.indexOf(id) < 0){
+      target = id ? document.getElementById(id) : null;
+      var pg = target && target.closest('.page');
+      if (!pg) return false;
+      pid = pg.id.slice(2);
+    } else if (!$('#p-'+id)) return false;
     if (isPC()){
-      $$('.page').forEach(function(p){ p.classList.toggle('active', p.id === 'p-'+id); });
-      window.scrollTo({ top: 0, behavior: 'instant' });
-    } else {
-      var el = $('#p-'+id);
-      window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - (id==='brand'?60:56)), behavior: (reduce||jump) ? 'instant' : 'smooth' });
+      $$('.page').forEach(function(p){ p.classList.toggle('active', p.id === 'p-'+pid); });
+      if (!target) window.scrollTo({ top: 0, behavior: 'instant' });
     }
-    mark(id);
+    var el = target || $('#p-'+pid);
+    if (target || !isPC()){
+      var off = target ? (($('.nav')||{}).offsetHeight||60) + ((el.closest('.page').querySelector('.pgnav')||{}).offsetHeight||0) : (pid==='brand'?60:56);
+      window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - off), behavior: (reduce||jump) ? 'instant' : 'smooth' });
+    }
+    mark(pid);
     closeMenu();
     revealNow();
     return true;
@@ -677,7 +698,8 @@ footer .f-logo i{display:inline-block;width:.26em;height:.26em;border-radius:50%
     if (isPC() && !$('.page.active')) { var f = $('.page'); if (f) f.classList.add('active'); }
     moveDot();
   });
-  if (location.hash) go(location.hash.slice(1), true);
+  // 메뉴·점 코드가 아래에서 준비된 뒤, 브라우저 기본 앵커 이동이 끝난 뒤에 맞춘다
+  if (location.hash) window.addEventListener('load', function(){ go(location.hash.slice(1), true); });
 
   /* ── 린의 점: 지금 보고 있는 메뉴 밑으로 ── */
   function moveDot(){
