@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<base href="/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- ===== 공통 머리 (_starter 1.4.0) : 값은 site.config.json 에서 채워짐 ===== -->
+<title>평택 고덕 우미 린 더 프리미어 평면도</title>
+<meta name="description" content="8개동 623세대 단지배치도와 동·호 배치, 전용 84~111㎡ 10개 타입(84A·84B·84D·94AT·94BT·94DT·101A·101B·111AT·111BT) 평면도와 면적, E-모델하우스 VR 안내.">
+<link rel="canonical" href="https://godeok-lynn.timeszip.com/unit/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="평택 고덕 우미 린 더 프리미어 평면도">
+<meta property="og:description" content="8개동 623세대 단지배치도와 동·호 배치, 전용 84~111㎡ 10개 타입(84A·84B·84D·94AT·94BT·94DT·101A·101B·111AT·111BT) 평면도와 면적, E-모델하우스 VR 안내.">
+<meta property="og:url" content="https://godeok-lynn.timeszip.com/unit/">
+<meta property="og:image" content="https://godeok-lynn.timeszip.com/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="평택 고덕 우미 린 더 프리미어 평면도">
+<meta name="twitter:description" content="8개동 623세대 단지배치도와 동·호 배치, 전용 84~111㎡ 10개 타입(84A·84B·84D·94AT·94BT·94DT·101A·101B·111AT·111BT) 평면도와 면적, E-모델하우스 VR 안내.">
+<meta name="twitter:image" content="https://godeok-lynn.timeszip.com/images/og.jpg">
+<meta name="geo.region" content="KR-41">
+<meta name="geo.placename" content="경기도 평택시 고덕동">
+<meta name="theme-color" content="#2B3036">
+<!-- 360° VR 부품용: 'three' 를 우리 폴더 파일로 연결 (VR 버튼을 누를 때만 실제로 받는다). 다른 스크립트보다 먼저 있어야 한다 -->
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://godeok-lynn.timeszip.com/unit/","url":"https://godeok-lynn.timeszip.com/unit/","name":"평택 고덕 우미 린 더 프리미어 평면도","description":"8개동 623세대 단지배치도와 동·호 배치, 전용 84~111㎡ 10개 타입(84A·84B·84D·94AT·94BT·94DT·101A·101B·111AT·111BT) 평면도와 면적, E-모델하우스 VR 안내.","inLanguage":"ko-KR","isPartOf":{"@id":"https://godeok-lynn.timeszip.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"평택 고덕 우미 린 더 프리미어","item":"https://godeok-lynn.timeszip.com/"},{"@type":"ListItem","position":2,"name":"단지배치·평면도","item":"https://godeok-lynn.timeszip.com/unit/"}]}]}</script>
+
+<!-- 토스애즈 픽셀: <head> 에, async·defer 금지 -->
+<script type="text/javascript" charset="UTF-8" src="https://static.toss.im/lex/v1.js"></script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap">
+<link rel="preload" as="image" href="images/hero.webp" media="(min-width:768px)" fetchpriority="high">
+<!-- PC(1024px 이상)는 페이지 하나씩, 그 밖은 한 장으로 이어서. 그리기 전에 정해야 깜빡이지 않는다 -->
+<script>if(window.innerWidth>=1024)document.documentElement.classList.add('pc')</script>
+<style>
+/* ===== 평택 고덕 우미 린 더 프리미어 — design-direction.md (공식 사이트 톤, 린의 점) ===== */
+:root{
+  --char:#2B3036;--char-d:#1F2328;--orange:#E8682A;--orange-d:#C4501A;--sky:#8FB8DA;--sky-l:#E8F1F8;
+  --stone:#F3F4F5;--brick:#6B4A3E;--ink:#1C1F23;--muted:#5B636D;--line:#E1E4E8;--bg:#fff;--brand:#2B3036;
+  --nav:68px;--wrap:1240px;--gut:clamp(20px,4vw,40px);--r:10px;
+  --sans:"Pretendard Variable",Pretendard,system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --num:"Outfit","Pretendard Variable",Pretendard,system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:var(--bg);font-family:var(--sans);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.25;letter-spacing:-.025em}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.num{font-family:var(--num);letter-spacing:-.01em}
+.nb{white-space:nowrap}
+
+/* 버튼 4상태 (필수) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border:1px solid transparent;border-radius:999px;
+  background:var(--orange-d);color:#fff;font:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;
+  transition:background-color .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),transform .15s var(--ease),box-shadow .2s var(--ease)}
+.btn:hover{background:#A9430F;transform:translateY(-2px);box-shadow:0 8px 18px -10px rgba(196,80,26,.8)}
+.btn:focus-visible{outline:3px solid var(--char);outline-offset:3px}
+.btn:active{transform:translateY(1px);box-shadow:none}
+.btn:disabled,.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+.btn.line{background:transparent;color:var(--char);border-color:var(--char)}
+.btn.line:hover{background:var(--char);color:#fff;box-shadow:none}
+.btn.dark{background:var(--char)}
+.btn.dark:hover{background:var(--char-d);box-shadow:0 8px 18px -10px rgba(0,0,0,.6)}
+.on-dark .btn.line{color:#fff;border-color:rgba(255,255,255,.7)}
+.on-dark .btn.line:hover{background:#fff;color:var(--char)}
+.on-dark .btn:focus-visible{outline-color:#fff}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--orange-d);outline-offset:2px}
+.tlink{color:var(--orange-d);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;transition:color .2s}
+.tlink:hover{color:var(--char)}
+
+/* ── 머리글 ── */
+.nav{position:fixed;inset:0 0 auto 0;height:var(--nav);z-index:50;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.nav-in{height:100%;display:flex;align-items:center;gap:20px}
+.logo{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--char);flex:none}
+.logo b{font-family:var(--num);font-weight:500;font-size:26px;letter-spacing:-.02em;line-height:1}
+.logo b i{display:inline-block;width:.26em;height:.26em;border-radius:50%;background:var(--orange);margin-left:.06em;vertical-align:baseline}
+.logo span{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:-.01em}
+.nav-menu{position:relative;display:flex;gap:2px;margin-left:auto}
+.nav-menu a{position:relative;padding:10px 14px;font-size:15px;font-weight:600;color:var(--muted);text-decoration:none;border-radius:8px;transition:color .2s}
+.nav-menu a:hover{color:var(--char)}
+.nav-menu a.on{color:var(--char)}
+/* 시그니처: 린의 점 — 보고 있는 메뉴 아래로 따라간다 */
+.nav-dot{position:absolute;left:0;bottom:-2px;width:7px;height:7px;border-radius:50%;background:var(--orange);transform:translateX(var(--x,0));transition:transform .45s var(--ease),opacity .2s;opacity:0;pointer-events:none}
+.nav-dot.show{opacity:1}
+.nav-tel{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--char);color:#fff;text-decoration:none;font-weight:700;font-size:15px;transition:background-color .2s,transform .15s}
+.nav-tel:hover{background:var(--orange-d)}
+.nav-tel:active{transform:translateY(1px)}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:0;background:none;cursor:pointer;position:relative;border-radius:8px}
+.burger span{position:absolute;left:11px;right:11px;height:2px;background:var(--char);transition:transform .25s,opacity .2s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.burger:hover{background:var(--stone)}
+
+/* ── 페이지(PC 다중 / 모바일 한 장) ── */
+.page{padding-top:var(--nav)}
+.pc .page{display:none}
+.pc .page.active{display:block}
+.page + .page{padding-top:0}
+.pc .page + .page{padding-top:var(--nav)}
+.sec{padding:clamp(64px,9vw,120px) 0}
+.sec.tint{background:var(--stone)}
+.sec.dark{background:var(--char);color:#fff}
+.label{display:inline-flex;align-items:center;gap:10px;font-family:var(--num);font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--orange-d);margin-bottom:16px}
+.label::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange)}
+.dark .label{color:#F4A57E}
+.h2{font-size:clamp(28px,3.6vw,44px);font-weight:700}
+.h2 em{font-style:normal;color:var(--orange-d)}
+.dark .h2 em{color:#F4A57E}
+.sub{margin-top:16px;font-size:clamp(16px,1.6vw,18px);color:var(--muted);max-width:60ch}
+.dark .sub{color:rgba(255,255,255,.78)}
+.h3{font-size:clamp(20px,2vw,24px);font-weight:700}
+.note{margin-top:28px;font-size:13px;line-height:1.7;color:var(--muted)}
+.dark .note{color:rgba(255,255,255,.66)}
+.note p+p{margin-top:2px}
+.frame{border-radius:var(--r);overflow:hidden;background:var(--stone)}
+.zoom{display:block;position:relative;overflow:hidden;border-radius:var(--r);cursor:zoom-in}
+.zoom img{transition:transform .6s var(--ease)}
+.zoom:hover img{transform:scale(1.025)}
+.zoom::after{content:"확대";position:absolute;right:12px;bottom:12px;padding:4px 10px 4px 26px;border-radius:999px;background:rgba(31,35,40,.78);color:#fff;font-size:12px;font-weight:600;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M21 21l-4.3-4.3M11 8v6M8 11h6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:13px;background-position:9px 50%}
+
+/* ── 1. 첫 화면 ── */
+.hero{position:relative;background:#fff;display:flex;flex-direction:column}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end;padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(28px,3.4vw,44px)}
+.hero .eyebrow{font-family:var(--num);font-size:13px;letter-spacing:.2em;color:var(--muted);margin-bottom:18px}
+.hero h1{font-size:clamp(34px,5vw,64px);font-weight:800;letter-spacing:-.04em;line-height:1.14;color:var(--char)}
+.hero h1 .h1-site{display:block;font-size:clamp(16px,1.6vw,20px);font-weight:700;letter-spacing:-.01em;line-height:1.4;margin-bottom:16px;color:var(--char)}
+.h1-site .ldot{display:inline-block;width:.42em;height:.42em;border-radius:50%;background:var(--orange);margin-left:.18em;vertical-align:.05em}
+.hero h1 .tag{display:block;color:var(--orange-d)}
+.hero .lead{margin-top:18px;font-size:clamp(16px,1.6vw,18px);color:var(--muted)}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--char)}
+.facts li{padding:16px 4px 14px;border-bottom:1px solid var(--line)}
+.facts li:nth-child(odd){padding-right:16px;border-right:1px solid var(--line)}
+.facts li:nth-child(even){padding-left:16px}
+.facts b{display:block;font-family:var(--num);font-weight:500;font-size:clamp(26px,2.6vw,34px);line-height:1.1;color:var(--char);letter-spacing:-.02em}
+.facts b small{font-family:var(--sans);font-size:.5em;font-weight:700;margin-left:2px}
+.facts span{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
+.cap-badge{display:flex;align-items:center;gap:10px;margin-top:14px;padding:12px 16px;border-radius:var(--r);background:var(--sky-l);color:var(--char);font-weight:700;font-size:15px}
+.cap-badge::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--orange)}
+.hero-img{position:relative;margin:0;overflow:hidden;aspect-ratio:1486/565;background:var(--sky-l)}
+.hero-img img{width:100%;height:100%;object-fit:cover;transform-origin:50% 70%;animation:heroZoom 8s var(--ease) both}
+@keyframes heroZoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero-img .cg{position:absolute;right:12px;bottom:10px;font-size:12px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+[data-enter]{animation:rise .9s var(--ease) both}
+[data-enter="2"]{animation-delay:.12s}[data-enter="3"]{animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* 첫 화면 아래: 핵심 4가지 */
+.points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,28px);margin-top:clamp(36px,5vw,56px)}
+.point{padding:clamp(24px,3vw,34px);border-radius:var(--r);background:#fff;border:1px solid var(--line)}
+.point h3{display:flex;gap:10px;align-items:baseline;font-size:clamp(19px,1.9vw,22px);color:var(--orange-d)}
+.point h3 .n{font-family:var(--num);font-weight:500;color:var(--char);font-size:.85em}
+.point ul{margin:14px 0 0;padding:0;list-style:none}
+.point li{position:relative;padding-left:14px;color:var(--ink)}
+.point li+li{margin-top:6px}
+.point li::before{content:"";position:absolute;left:0;top:.75em;width:5px;height:1px;background:var(--muted)}
+.aerial{margin-top:clamp(36px,5vw,56px)}
+.tour{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:clamp(32px,4vw,48px)}
+.tour a{display:block;text-decoration:none;color:inherit;border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.tour a:hover{transform:translateY(-2px);box-shadow:0 16px 30px -22px rgba(31,35,40,.55)}
+.tour .ph{aspect-ratio:4/3;overflow:hidden;background:var(--stone)}
+.tour .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.tour a:hover .ph img{transform:scale(1.03)}
+.tour .tx{padding:18px 20px 20px}
+.tour .tx b{display:block;font-size:18px;color:var(--char)}
+.tour .tx span{display:block;margin-top:4px;font-size:15px;color:var(--muted)}
+.tour .tx i{font-style:normal;color:var(--orange-d);font-weight:700}
+
+/* ── 2. 입지 ── */
+.loc-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(32px,4vw,48px);align-items:start}
+.map{position:relative}
+.map .ring{position:absolute;left:24.5%;top:61.8%;width:0;height:0;pointer-events:none}
+.map .ring::before,.map .ring::after,.map .ring i{content:"";position:absolute;left:-60px;top:-60px;width:120px;height:120px;border-radius:50%;border:2px solid var(--orange);opacity:0;animation:ring 3.2s var(--ease) infinite}
+.map .ring::after{animation-delay:1.06s}
+.map .ring i{animation-delay:2.13s}
+.map .ring b{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px #fff}
+@keyframes ring{0%{transform:scale(.15);opacity:.95}100%{transform:scale(1.5);opacity:0}}
+.loc-list{list-style:none;margin:0;padding:0;border-top:2px solid var(--char)}
+.loc-list>li{padding:20px 0;border-bottom:1px solid var(--line)}
+.loc-list small{display:block;font-size:14px;color:var(--muted);font-weight:600}
+.loc-list b{display:block;font-size:clamp(19px,1.8vw,22px);color:var(--char);margin-top:2px}
+.loc-list p{margin-top:8px;font-size:15px;color:var(--ink)}
+.photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:clamp(36px,5vw,56px)}
+.photos .zoom{border-radius:8px}
+
+/* ── 3. 프리미엄 ── */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:clamp(32px,4vw,48px)}
+.split.rev>:first-child{order:2}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,1.6vw,20px);margin-top:clamp(14px,1.6vw,20px)}
+.pair img,.trio img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding:0;list-style:none}
+.chips li{padding:6px 14px;border-radius:999px;background:var(--stone);font-size:14px;font-weight:600;color:var(--char)}
+.dark .chips li{background:rgba(255,255,255,.1);color:#fff}
+.center-name{font-family:var(--num);font-size:20px;font-weight:500;letter-spacing:.02em;margin-top:26px}
+.center-name:first-child{margin-top:0}
+.trio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:16px}
+.trio img{aspect-ratio:1/1}
+.air-list{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 20px}
+.air-list li{position:relative;padding-left:16px;font-size:15px}
+.air-list li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--sky)}
+.air-img{max-height:760px;overflow:auto;border-radius:var(--r);border:1px solid var(--line);background:#fff}
+.hn{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;margin-top:clamp(32px,4vw,48px)}
+.hn img{width:clamp(200px,22vw,280px);filter:drop-shadow(0 24px 30px rgba(31,35,40,.22))}
+.hn p+p{margin-top:14px}
+.hn .lg{font-size:clamp(20px,2.2vw,26px);font-weight:700;line-height:1.45;color:var(--char)}
+
+/* ── 4. 평면도 ── */
+.plan-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,2.4vw,28px);margin-top:clamp(28px,4vw,40px)}
+.plan-two h3{margin-bottom:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(28px,4vw,40px)}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--char);font:inherit;font-family:var(--num);font-weight:500;font-size:16px;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s,transform .15s}
+.tab:hover{border-color:var(--char)}
+.tab:active{transform:translateY(1px)}
+.tab[aria-selected="true"]{background:var(--char);border-color:var(--char);color:#fff}
+.tab:disabled{opacity:.5;cursor:not-allowed}
+.tpanel{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:22px;padding:clamp(18px,3vw,36px);border-radius:var(--r);background:#fff;border:1px solid var(--line)}
+.tpanel[hidden]{display:none}
+.tpanel .zoom{background:#fff;display:flex;align-items:center;justify-content:center;min-height:320px}
+.tpanel .zoom img{max-height:560px;width:auto;margin:0 auto}
+.tinfo h3{font-family:var(--num);font-weight:500;font-size:clamp(30px,3vw,40px);color:var(--char);letter-spacing:-.02em}
+.tinfo h3 small{font-family:var(--sans);font-size:.42em;font-weight:700;color:var(--muted);margin-left:8px;letter-spacing:0}
+.tinfo dl{margin:16px 0 0;display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:15px}
+.tinfo dt{color:var(--muted)}
+.tinfo dd{margin:0;font-weight:700;font-family:var(--num)}
+.tinfo .key{margin-top:18px;border:1px solid var(--line);border-radius:8px;overflow:hidden;max-width:320px}
+.tinfo .vr-go{margin-top:18px}
+.tinfo .ob{display:inline-block;margin-top:14px;padding:4px 12px;border-radius:999px;background:var(--sky-l);font-size:13px;font-weight:700;color:var(--char)}
+.tbl-wrap{margin-top:clamp(36px,5vw,56px);overflow-x:auto}
+table.area{width:100%;border-collapse:collapse;font-size:15px;min-width:560px;background:#fff}
+table.area caption{text-align:left;font-weight:700;font-size:clamp(19px,1.9vw,22px);color:var(--char);padding-bottom:12px}
+table.area th,table.area td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:right;font-family:var(--num)}
+table.area th:first-child,table.area td:first-child{text-align:left}
+table.area thead th{font-family:var(--sans);font-size:14px;color:var(--muted);font-weight:600;border-bottom:2px solid var(--char)}
+table.area tfoot td{font-weight:600;border-bottom:0}
+.sources{margin-top:12px;font-size:14px;color:var(--muted)}
+.sources a{color:var(--orange-d);text-decoration:underline;text-underline-offset:3px}
+.sources a:hover{color:var(--char)}
+.vr-box{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(28px,4vw,40px)}
+.vr-card{padding:clamp(22px,3vw,32px);border-radius:var(--r);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.vr-btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.vr-btns .btn{width:100%}
+.vr-card p{color:rgba(255,255,255,.8);margin-top:8px}
+
+/* ── 5. 분양안내 ── */
+.ov{width:100%;border-collapse:collapse;margin-top:clamp(28px,4vw,40px);border-top:2px solid var(--char);font-size:16px}
+.ov th,.ov td{padding:16px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.ov th{width:22%;min-width:110px;color:var(--muted);font-weight:600;background:var(--stone)}
+.faq-wrap{margin-top:clamp(56px,7vw,88px)}
+.faq{margin:20px 0 0;border-top:2px solid var(--char)}
+.faq dt{padding:20px 0 0;font-weight:700;font-size:17px;color:var(--char);display:flex;gap:10px}
+.faq dt::before{content:"Q";font-family:var(--num);color:var(--orange-d);font-weight:600}
+.faq dd{margin:8px 0 0;padding:0 0 20px 24px;border-bottom:1px solid var(--line);color:var(--ink);overflow-wrap:anywhere}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(56px,7vw,88px);padding:clamp(24px,4vw,44px);border-radius:var(--r);background:var(--char);color:#fff}
+.visit .addr{font-size:clamp(20px,2.2vw,26px);font-weight:700;margin-top:10px}
+.visit .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+/* ── 6. 방문예약 ── */
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);margin-top:clamp(28px,4vw,40px);align-items:start}
+.ct-side .tel{display:block;font-family:var(--num);font-size:clamp(36px,4.4vw,54px);font-weight:500;color:var(--char);text-decoration:none;margin-top:10px;letter-spacing:-.02em}
+.ct-side .tel:hover{color:var(--orange-d)}
+.ct-side ul{margin:22px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.ct-side li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:16px}
+.ct-side li b{flex:none;width:88px;color:var(--muted);font-weight:600}
+form[data-consult]{padding:clamp(22px,3.4vw,40px);border-radius:var(--r);background:#fff;border:1px solid var(--line)}
+.fld{display:block;margin-bottom:16px}
+.fld>span{display:block;font-size:14px;font-weight:700;margin-bottom:6px;color:var(--char)}
+.fld>span i{font-style:normal;color:var(--orange-d)}
+.fld input,.fld select,.fld textarea{width:100%;min-height:50px;padding:12px 14px;border:1px solid #C9CED4;border-radius:8px;background:#fff;font:inherit;font-size:16px;color:var(--ink);transition:border-color .2s}
+.fld textarea{min-height:110px;resize:vertical}
+.fld input:hover,.fld select:hover,.fld textarea:hover{border-color:var(--char)}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--orange-d);outline:2px solid var(--orange-d);outline-offset:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin-top:8px;cursor:pointer}
+.chk input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--orange-d)}
+.priv{margin:8px 0 0 30px;font-size:13px;color:var(--muted)}
+.priv summary{cursor:pointer;color:var(--char);text-decoration:underline;text-underline-offset:3px;width:max-content}
+.priv summary:hover{color:var(--orange-d)}
+.priv div{margin-top:8px;padding:12px 14px;background:#fff;border-radius:8px;line-height:1.7}
+.form-err{color:#B3261E;min-height:1.4em;margin:12px 0 4px;font-size:14px;font-weight:600}
+form[data-consult] .btn{width:100%;min-height:56px;font-size:17px}
+.done{padding:clamp(28px,4vw,44px);border-radius:var(--r);background:var(--char);color:#fff;font-size:18px;font-weight:700}
+
+/* ── 바닥글 ── */
+footer{background:var(--char-d);color:rgba(255,255,255,.82);padding:clamp(48px,6vw,72px) 0 clamp(96px,8vw,72px);font-size:14px}
+footer .f-logo{font-family:var(--num);font-size:24px;font-weight:500;color:#fff}
+footer .f-logo i{display:inline-block;width:.26em;height:.26em;border-radius:50%;background:var(--orange);margin-left:.06em}
+.f-note{margin-top:18px;line-height:1.8;max-width:90ch}
+.ftr-biz{margin-top:22px;line-height:1.9;font-size:13px}
+.ftr-biz b{color:#fff}
+.ftr-biz a{color:#fff}
+.ftr-links{margin-top:18px;font-size:13px;line-height:1.9}
+.ftr-links a{color:#fff;text-decoration:underline;text-underline-offset:3px;margin:0 3px}
+.ftr-links a:hover,.ftr-links a:focus-visible,.ftr-biz a:hover{color:#F4A57E}
+.ftr-cr{margin-top:18px;font-size:12px;color:rgba(255,255,255,.62)}
+.ftr-links a,.ftr-biz a,.sources a,.vr-hd a,.priv summary,.priv a{display:inline-block;padding:6px 0}
+
+/* ── 모바일 하단 고정 바 ── */
+.mbar{display:none}
+
+/* ── VR 창 ── */
+.vr-dlg{width:min(1200px,94vw);height:min(820px,88vh);padding:0;border:0;border-radius:14px;overflow:hidden;background:#000;color:#fff}
+.vr-dlg::backdrop{background:rgba(15,17,20,.78)}
+.vr-dlg[open]{display:flex;flex-direction:column}
+.vr-hd{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 18px;background:var(--char);flex:none}
+.vr-hd b{font-size:16px;margin-right:auto}
+.vr-hd a{color:#fff;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.vr-hd a:hover{color:#F4A57E}
+.vr-x{width:44px;height:44px;border:0;border-radius:8px;background:rgba(255,255,255,.12);color:#fff;font-size:22px;line-height:1;cursor:pointer;transition:background-color .2s}
+.vr-x:hover{background:var(--orange-d)}
+.vr-x:active{transform:translateY(1px)}
+.vr-dlg iframe{flex:1;width:100%;border:0;background:#111}
+.vr-ft{flex:none;padding:8px 18px;font-size:12px;color:rgba(255,255,255,.75);background:var(--char-d)}
+
+/* 등장(한 번만) */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* ── 반응형 ── */
+@media (max-width:1023px){
+  :root{--nav:58px}
+  .burger{display:block}
+  .nav-tel{display:none}
+  .nav-dot{display:none}
+  .nav-menu{position:fixed;top:var(--nav);left:0;right:0;flex-direction:column;gap:0;padding:8px var(--gut) 20px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(0,0,0,.3);transform:translateY(-130%);transition:transform .3s var(--ease);visibility:hidden}
+  .nav-menu.open{transform:none;visibility:visible}
+  .nav-menu a{padding:14px 4px;font-size:17px;border-bottom:1px solid var(--line);border-radius:0}
+  .hero-top{grid-template-columns:minmax(0,1fr);align-items:start}
+  .loc-grid,.split,.ct,.vr-box,.visit,.hn{grid-template-columns:minmax(0,1fr)}
+  .split.rev>:first-child{order:0}
+  .photos{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tpanel{grid-template-columns:minmax(0,1fr)}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:40;height:60px;padding-bottom:env(safe-area-inset-bottom);background:var(--char);box-shadow:0 -6px 20px -10px rgba(0,0,0,.4)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;color:#fff;text-decoration:none;font-weight:700;font-size:16px;transition:background-color .2s}
+  .mbar a+a{background:var(--orange-d)}
+  .mbar a:hover{background:var(--char-d)}
+  .mbar a+a:hover{background:#A9430F}
+  .mbar a:active{opacity:.85}
+  body{padding-bottom:60px}
+}
+@media (max-width:767px){
+  .tour{grid-template-columns:minmax(0,1fr)}
+  .tour a{display:grid;grid-template-columns:120px minmax(0,1fr)}
+  .tour .ph{aspect-ratio:auto;height:100%}
+  .points,.plan-two,.pair,.air-list,.two{grid-template-columns:minmax(0,1fr)}
+  .photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-img{aspect-ratio:1100/650;order:-1}
+  .hero-top{padding-top:28px}
+  .hero .cta-row .btn{flex:1 1 140px}
+  .vr-btns{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .ov th{width:34%}
+  .ct-side li b{width:76px}
+  .vr-dlg{width:100vw;height:100dvh;max-width:none;max-height:none;border-radius:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<style>/* 하위 페이지 머리 (make-subpages.mjs 가 넣음) */
+.sub-hd{background:var(--char);color:#fff;padding:clamp(34px,6vw,64px) 0 clamp(26px,4vw,40px)}
+.sub-hd .crumb{font-size:13px;letter-spacing:.02em;opacity:.78;margin:0 0 10px}
+.sub-hd .crumb a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.sub-hd .crumb a:hover,.sub-hd .crumb a:focus-visible{opacity:1;color:#F4A57E}
+.sub-hd h1{font-size:clamp(26px,4.4vw,44px);line-height:1.2;letter-spacing:-.03em;margin:0 0 10px;color:inherit}
+.sub-hd p.lead{margin:0;max-width:62ch;opacity:.86;font-size:clamp(15px,1.7vw,17px)}
+.sub-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.sub-nav a{border:1px solid currentColor;border-radius:999px;padding:6px 14px;font-size:14px;color:inherit;text-decoration:none;opacity:.85}
+.sub-nav a:hover,.sub-nav a:focus-visible{opacity:1;background:#F4A57E;color:var(--char);border-color:#F4A57E}
+.sub-nav a[aria-current]{opacity:1;background:#fff;color:var(--char)}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="/" aria-label="평택 고덕 우미 린 더 프리미어 처음으로"><b>Lynn<i></i></b><span>평택 고덕 더 프리미어</span></a>
+    <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+    <nav class="nav-menu" id="navMenu" aria-label="주요 메뉴">
+      <a href="/">단지소개</a>
+      <a href="/location/">입지환경</a>
+      <a href="/premium/">프리미엄</a>
+      <a href="/unit/" class="on" aria-current="page">단지배치·평면도</a>
+      <a href="/guide/">분양안내</a>
+      <a href="/contact/">방문예약</a>
+      <i class="nav-dot" id="navDot" aria-hidden="true"></i>
+    </nav>
+    <a class="nav-tel" href="tel:1555-1087"><span>대표번호</span> <span class="num">1555-1087</span></a>
+  </div>
+</header>
+
+<main>
+<!-- ══ 1. 단지소개 ══ -->
+
+
+<!-- ══ 2. 입지환경 ══ -->
+
+
+<!-- ══ 3. 프리미엄 ══ -->
+
+
+<!-- ══ 4. 단지배치·평면도 ══ -->
+<section class="page active" id="p-unit">
+<div class="sub-hd"><div class="wrap">
+  <p class="crumb"><a href="/">평택 고덕 우미 린 더 프리미어</a> › 단지배치·평면도</p>
+  <h1>평택 고덕 우미 린 더 프리미어 단지배치도·평면도</h1>
+  <p class="lead">8개동 623세대 단지배치도와 동·호 배치, 전용 84~111㎡ 10개 타입(84A·84B·84D·94AT·94BT·94DT·101A·101B·111AT·111BT) 평면도와 면적, E-모델하우스 VR 안내.</p>
+  <nav class="sub-nav" aria-label="평택 고덕 우미 린 더 프리미어 안내"><a href="/location/">입지환경</a><a href="/premium/">프리미엄</a><a href="/unit/" aria-current="page">단지배치·평면도</a><a href="/guide/">분양안내·자주 묻는 질문</a><a href="/contact/">견본주택·방문예약</a></nav>
+</div></div>
+  <div class="sec">
+    <div class="wrap">
+      <p class="label">Site Plan</p>
+      <h2 class="h2 reveal">단지배치도와<br><em>동·호 배치</em></h2>
+      <p class="sub">8개동(3301~3308동) 623세대. 주출입구와 부출입구, Sports Center·Edu Center 위치를 확인하세요. 그림을 누르면 크게 볼 수 있습니다.</p>
+      <div class="plan-two">
+        <div><h3 class="h3">단지배치도</h3><a class="zoom" href="images/siteplan.webp" data-gallery="단지배치"><img src="images/siteplan.webp" alt="평택 고덕 우미 린 더 프리미어 단지배치도" width="1100" height="842" loading="lazy"></a></div>
+        <div><h3 class="h3">동·호 배치도</h3><a class="zoom" href="images/dongho.webp" data-gallery="단지배치"><img src="images/dongho.webp" alt="동별 타입 배치도" width="1100" height="1050" loading="lazy"></a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec tint">
+    <div class="wrap">
+      <p class="label">Unit Plan</p>
+      <h2 class="h2 reveal">전용 84~111㎡<br><em>10개 타입 평면도</em></h2>
+      <p class="sub">발코니 확장형 기준 평면입니다. 타입을 고르면 평면과 동 위치(키맵), 면적이 바뀝니다.</p>
+      <div class="tabs" role="tablist" aria-label="평면 타입">
+        <button class="tab" role="tab" id="t-84a" aria-controls="tp-84a" aria-selected="true">84A</button>
+        <button class="tab" role="tab" id="t-84b" aria-controls="tp-84b" aria-selected="false" tabindex="-1">84B</button>
+        <button class="tab" role="tab" id="t-84d" aria-controls="tp-84d" aria-selected="false" tabindex="-1">84D</button>
+        <button class="tab" role="tab" id="t-94at" aria-controls="tp-94at" aria-selected="false" tabindex="-1">94AT</button>
+        <button class="tab" role="tab" id="t-94bt" aria-controls="tp-94bt" aria-selected="false" tabindex="-1">94BT</button>
+        <button class="tab" role="tab" id="t-94dt" aria-controls="tp-94dt" aria-selected="false" tabindex="-1">94DT</button>
+        <button class="tab" role="tab" id="t-101a" aria-controls="tp-101a" aria-selected="false" tabindex="-1">101A</button>
+        <button class="tab" role="tab" id="t-101b" aria-controls="tp-101b" aria-selected="false" tabindex="-1">101B</button>
+        <button class="tab" role="tab" id="t-111at" aria-controls="tp-111at" aria-selected="false" tabindex="-1">111AT</button>
+        <button class="tab" role="tab" id="t-111bt" aria-controls="tp-111bt" aria-selected="false" tabindex="-1">111BT</button>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-84a" aria-labelledby="t-84a">
+        <a class="zoom" href="images/plan-84a.webp" data-gallery="평면도"><img src="images/plan-84a.webp" alt="84A 타입 평면도(발코니 확장형)" width="619" height="451" loading="lazy"></a>
+        <div class="tinfo">
+          <h3>84A<small>309세대</small></h3>
+          <dl><dt>주택형</dt><dd>084.9343A</dd><dt>전용면적</dt><dd>84.9343㎡</dd><dt>공급면적</dt><dd>110.2002㎡</dd><dt>공급금액</dt><dd>상담 시 안내</dd></dl>
+          <div class="key"><img src="images/key-84a.webp" alt="84A 타입 동 위치 키맵" width="492" height="406" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-84b" aria-labelledby="t-84b" hidden>
+        <a class="zoom" href="images/plan-84b.webp" data-gallery="평면도"><img src="images/plan-84b.webp" alt="84B 타입 평면도(발코니 확장형)" width="549" height="405" loading="lazy"></a>
+        <div class="tinfo">
+          <h3>84B<small>61세대</small></h3>
+          <dl><dt>주택형</dt><dd>084.9075B</dd><dt>전용면적</dt><dd>84.9075㎡</dd><dt>공급면적</dt><dd>110.5732㎡</dd><dt>공급금액</dt><dd>상담 시 안내</dd></dl>
+          <div class="key"><img src="images/key-84b.webp" alt="84B 타입 동 위치 키맵" width="465" height="397" loading="lazy"></div>
+          <button type="button" class="btn dark vr-go" data-tour="type4" data-tour-title="84B">84B E-모델하우스 VR</button>
+        </div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-84d" aria-labelledby="t-84d" hidden>
+        <a class="zoom" href="images/plan-84d.webp" data-gallery="평면도"><img src="images/plan-84d.webp" alt="84D 타입 평면도(발코니 확장형)" width="755" height="459" loading="lazy"></a>
+        <div class="tinfo">
+          <h3>84D<small>30세대</small></h3>
+          <dl><dt>주택형</dt><dd>084.8505D</dd><dt>전용면적</dt><dd>84.8505㎡</dd><dt>공급면적</dt><dd>111.0782㎡</dd><dt>공급금액</dt><dd>상담 시 안내</dd></dl>
+          <div class="key"><img src="images/key-84d.webp" alt="84D 타입 동 위치 키맵" width="465" height="382" loading="lazy"></div>
+          <button type="button" class="btn dark vr-go" data-tour="type3" data-tour-title="84D">84D E-모델하우스 VR</button>
+        </div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-94at" aria-labelledby="t-94at" hidden>
+        <a class="zoom" href="images/plan-94at.webp" data-gallery="평면도"><img src="images/plan-94at.webp" alt="94AT 타입 평면도(발코니 확장형)" width="640" height="520" loading="lazy"></a>
+        <div class="tinfo">
+          <h3>94AT<small>49세대</small></h3>
+          <dl><dt>주택형</dt><dd>094.3143A</dd><dt>전용면적</dt><dd>94.3143㎡</dd><dt>공급면적</dt><dd>121.5382㎡</dd><dt>공급금액</dt><dd>상담 시 안내</dd></dl>
+          <span class="ob">오픈형 발코니</span>
+          <div class="key"><img src="images/key-94at.webp" alt="94AT 타입 동 위치 키맵" width="450" height="380" loading="lazy"></div>
+          <button type="button" class="btn dark vr-go" data-tour="type2" data-tour-title="94AT">94AT E-모델하우스 VR</button>
+        </div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-94bt" aria-labelledby="t-94bt" hidden>
+        <a class="zoom" href="images/plan-94bt.webp" data-gallery="평면도"><img src="images/plan-94bt.webp" alt="94BT 타입 평면도(발코니 확장형)" width="558" height="468" loading="lazy"></a>
+        <div class="tinfo">
+          <h3>94BT<small>24세대</small></h3>
+          <dl><dt>주택형</dt><dd>094.2875B</dd><dt>전용면적</dt><dd>94.2875㎡</dd><dt>공급면적</dt><dd>121.9112㎡</dd><dt>공급금액</dt><dd>상담 시 안내</dd></dl>
+          <span class="ob">오픈형 발코니</span>
+          <div class="key"><img src="images/key-94bt.webp" alt="94BT 타입 동 위치 키맵" width="457" height="372" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-94dt" aria-labelledby="t-94dt" hidden>
+        <a class="zoom" href="images/plan-94dt.webp" data-gallery="평면도"><img src="images/plan-94dt.webp" alt="94DT 타입 평면도(발코니 확장형)" width="796" height="466" loading="lazy"></a>
+        <div class="tinfo">
+          <h3>94DT<small>6세대</small></h3>
+          <dl><dt>주택형</dt><dd>094.3805D</dd><dt>전용면적</dt><dd>94.3805㎡</dd><dt>공급면적</dt><dd>122.5975㎡</dd><dt>공급금액</dt><dd>상담 시 안내</dd></dl>
+          <span class="ob">오픈형 발코니</span>
+          <div class="key"><img src="images/key-94dt.webp" alt="94DT 타입 동 위치 키맵" width="484" height="403" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-101a" aria-labelledby="t-101a" hidden>
+        <a class="zoom" href="images/plan-101a.webp" data-gallery="평면도"><img src="images/plan-101a.webp" alt="101A 타입 평면도(발코니 확장형)" width="523" height="511" loading="lazy"></a>
+        <div class="tinfo">
+          <h3>101A<small>75세대</small></h3>
+          <dl><dt>주택형</dt><dd>101.8311A</dd><dt>전용면적</dt><dd>101.8311㎡</dd><dt>공급면적</dt><dd>131.0502㎡</dd><dt>공급금액</dt><dd>상담 시 안내</dd></dl>
+          <div class="key"><img src="images/key-101a.webp" alt="101A 타입 동 위치 키맵" width="457" height="370" loading="lazy"></div>
+          <button type="button" class="btn dark vr-go" data-tour="type1" data-tour-title="101A">101A E-모델하우스 VR</button>
+        </div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-101b" aria-labelledby="t-101b" hidden>
+        <a class="zoom" href="images/plan-101b.webp" data-gallery="평면도"><img src="images/plan-101b.webp" alt="101B 타입 평면도(발코니 확장형)" width="568" height="504" loading="lazy"></a>
+        <div class="tinfo">
+          <h3>101B<small>54세대</small></h3>
+          <dl><dt>주택형</dt><dd>101.8531B</dd><dt>전용면적</dt><dd>101.8531㎡</dd><dt>공급면적</dt><dd>131.6827㎡</dd><dt>공급금액</dt><dd>상담 시 안내</dd></dl>
+          <div class="key"><img src="images/key-101b.webp" alt="101B 타입 동 위치 키맵" width="463" height="358" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-111at" aria-labelledby="t-111at" hidden>
+        <a class="zoom" href="images/plan-111at.webp" data-gallery="평면도"><img src="images/plan-111at.webp" alt="111AT 타입 평면도(발코니 확장형)" width="520" height="571" loading="lazy"></a>
+        <div class="tinfo">
+          <h3>111AT<small>6세대</small></h3>
+          <dl><dt>주택형</dt><dd>111.5911A</dd><dt>전용면적</dt><dd>111.5911㎡</dd><dt>공급면적</dt><dd>142.8475㎡</dd><dt>공급금액</dt><dd>상담 시 안내</dd></dl>
+          <span class="ob">오픈형 발코니</span>
+          <div class="key"><img src="images/key-111at.webp" alt="111AT 타입 동 위치 키맵" width="466" height="382" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="tpanel" role="tabpanel" id="tp-111bt" aria-labelledby="t-111bt" hidden>
+        <a class="zoom" href="images/plan-111bt.webp" data-gallery="평면도"><img src="images/plan-111bt.webp" alt="111BT 타입 평면도(발코니 확장형)" width="561" height="568" loading="lazy"></a>
+        <div class="tinfo">
+          <h3>111BT<small>9세대</small></h3>
+          <dl><dt>주택형</dt><dd>111.4331B</dd><dt>전용면적</dt><dd>111.4331㎡</dd><dt>공급면적</dt><dd>143.2625㎡</dd><dt>공급금액</dt><dd>상담 시 안내</dd></dl>
+          <span class="ob">오픈형 발코니</span>
+          <div class="key"><img src="images/key-111bt.webp" alt="111BT 타입 동 위치 키맵" width="456" height="372" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="tbl-wrap">
+        <table class="area">
+          <caption>타입별 면적·세대수</caption>
+          <thead><tr><th scope="col">타입</th><th scope="col">주택형</th><th scope="col">전용면적(㎡)</th><th scope="col">공급면적(㎡)</th><th scope="col">특별공급</th><th scope="col">일반공급</th><th scope="col">합계(세대)</th></tr></thead>
+          <tbody>
+            <tr><td>84A</td><td>084.9343A</td><td>84.9343</td><td>110.2002</td><td>200</td><td>109</td><td>309</td></tr>
+            <tr><td>84B</td><td>084.9075B</td><td>84.9075</td><td>110.5732</td><td>40</td><td>21</td><td>61</td></tr>
+            <tr><td>84D</td><td>084.8505D</td><td>84.8505</td><td>111.0782</td><td>20</td><td>10</td><td>30</td></tr>
+            <tr><td>94AT</td><td>094.3143A</td><td>94.3143</td><td>121.5382</td><td>7</td><td>42</td><td>49</td></tr>
+            <tr><td>94BT</td><td>094.2875B</td><td>94.2875</td><td>121.9112</td><td>4</td><td>20</td><td>24</td></tr>
+            <tr><td>94DT</td><td>094.3805D</td><td>94.3805</td><td>122.5975</td><td>1</td><td>5</td><td>6</td></tr>
+            <tr><td>101A</td><td>101.8311A</td><td>101.8311</td><td>131.0502</td><td>10</td><td>65</td><td>75</td></tr>
+            <tr><td>101B</td><td>101.8531B</td><td>101.8531</td><td>131.6827</td><td>6</td><td>48</td><td>54</td></tr>
+            <tr><td>111AT</td><td>111.5911A</td><td>111.5911</td><td>142.8475</td><td>0</td><td>6</td><td>6</td></tr>
+            <tr><td>111BT</td><td>111.4331B</td><td>111.4331</td><td>143.2625</td><td>0</td><td>9</td><td>9</td></tr>
+          </tbody>
+          <tfoot><tr><td>합계</td><td></td><td></td><td></td><td>288</td><td>335</td><td>623</td></tr></tfoot>
+        </table>
+      </div>
+      <p class="sources">출처: <a href="https://pg2.lynn.co.kr/fileview/1880/%ED%8F%89%ED%83%9D%20%EA%B3%A0%EB%8D%95%20%EC%9A%B0%EB%AF%B8%20%EB%A6%B0%20%EB%8D%94%20%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%20%EC%9E%85%EC%A3%BC%EC%9E%90%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf" target="_blank" rel="noopener">입주자모집공고(시행사 공식)</a> · 공급금액은 상담 시 안내</p>
+      <div class="note">
+        <p>※ 상기 평면도는 소비자의 이해를 돕기 위한 것으로 정확한 내용은 견본주택에 비치된 설계도서를 반드시 확인하시기 바랍니다.</p>
+        <p>※ 상기 세대의 평면, 면적, 색상 등은 실제 시공 시 다소 차이가 있을 수 있으며, 확장여부에 따라 일부 마감재 및 시공의 차이가 있을 수 있습니다.</p>
+        <p>※ 오픈형 발코니 적용 타입: 94AT·94BT·94DT·111AT·111BT</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec dark on-dark" id="vr">
+    <div class="wrap">
+      <p class="label">E-Model House</p>
+      <h2 class="h2 reveal">견본주택에 가지 않고<br><em>VR로 미리 둘러보기</em></h2>
+      <div class="vr-box">
+        <div class="vr-card">
+          <h3 class="h3">E-모델하우스 4개 타입</h3>
+          <p>타입을 누르면 이 화면 위에 VR 창이 열립니다. ✕를 누르면 보던 자리로 돌아옵니다.</p>
+          <div class="vr-btns">
+            <button type="button" class="btn" data-tour="type4" data-tour-title="84B">84B 둘러보기</button>
+            <button type="button" class="btn" data-tour="type3" data-tour-title="84D">84D 둘러보기</button>
+            <button type="button" class="btn" data-tour="type2" data-tour-title="94AT">94AT 둘러보기</button>
+            <button type="button" class="btn" data-tour="type1" data-tour-title="101A">101A 둘러보기</button>
+          </div>
+        </div>
+        <div class="vr-card">
+          <h3 class="h3">항공 VR</h3>
+          <p>단지와 주변을 하늘에서 둘러봅니다. 새 탭으로 열리며, 탭을 닫으면 이 홈페이지로 돌아옵니다.</p>
+          <div class="vr-btns" style="grid-template-columns:minmax(0,1fr)">
+            <a class="btn line" href="https://www.lynn.co.kr/webfile/pg2_sky/" target="_blank" rel="noopener">항공 VR 새 탭으로 열기</a>
+          </div>
+        </div>
+      </div>
+      <div class="note"><p>※ 본 VR 투어는 소비자의 이해를 돕기 위해 제작된 것으로 실제와 다소 차이가 있을 수 있습니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 5. 분양안내 ══ -->
+
+
+<!-- ══ 6. 방문예약 ══ -->
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="f-logo">Lynn<i></i></p>
+    <p class="f-note">본 홈페이지의 내용은 입주자모집공고를 기준으로 하며, 공고와 다른 경우 입주자모집공고가 우선합니다.
+       이미지·CG는 소비자의 이해를 돕기 위한 것으로 실제와 다를 수 있습니다. 분양가·계약 조건은 상담 시 안내해 드립니다.</p>
+    <div class="ftr-biz">
+      <b>사이트 운영자 정보</b><br>
+      <span>상호 더 타임즈 플레이스</span> · <span>대표자 심준형</span> ·
+      <span>사업자등록번호 807-62-00976</span><br>
+      <span>사업장 주소 서울특별시 마포구 양화로 56, 7층 709호</span><br>
+      <span>대표전화 <a href="tel:1555-1087">1555-1087</a></span> ·
+      <span>휴대전화 <a href="tel:010-4257-6655">010-4257-6655</a></span> ·
+      <a href="/privacy.html">개인정보 처리방침</a>
+    </div>
+    <nav class="ftr-links" aria-label="평택 고덕 우미 린 더 프리미어 안내">현장 안내 — <a href="/location/">입지환경</a> · <a href="/premium/">프리미엄</a> · <a href="/unit/">단지배치·평면도</a> · <a href="/guide/">분양안내·자주 묻는 질문</a> · <a href="/contact/">견본주택·방문예약</a></nav>
+    <p class="ftr-cr">© 2026 더 타임즈 플레이스. 평택 고덕 우미 린 더 프리미어 분양 안내.</p>
+  </div>
+</footer>
+
+<!-- 모바일 하단 고정 바 -->
+<nav class="mbar" aria-label="빠른 상담">
+  <a href="tel:1555-1087">전화상담 1555-1087</a>
+  <a href="/contact/">방문예약</a>
+</nav>
+
+<!-- E-모델하우스 VR 창: 제작사 원본(공식 번호·관심고객 폼 없음). ✕ 누르면 그 자리로 -->
+<dialog class="vr-dlg" id="vrDlg" aria-labelledby="vrTitle">
+  <div class="vr-hd">
+    <b id="vrTitle">E-모델하우스</b>
+    <a id="vrNew" href="https://lynn.thevr.co.kr/projects/Godeok_2nd/tour/" target="_blank" rel="noopener">새 창으로 보기</a>
+    <button type="button" class="vr-x" id="vrClose" aria-label="VR 닫기">✕</button>
+  </div>
+  <iframe id="vrFrame" title="E-모델하우스 VR" allow="fullscreen; accelerometer; gyroscope" allowfullscreen></iframe>
+  <p class="vr-ft">본 VR 투어는 소비자의 이해를 돕기 위해 제작된 것으로 실제와 다소 차이가 있을 수 있습니다.</p>
+</dialog>
+
+<script>
+(function(){
+  'use strict';
+  var $ = function(s,r){ return (r||document).querySelector(s); };
+  var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+
+  /* ── 페이지 전환: PC 는 한 페이지씩, 모바일·태블릿은 한 장에서 스크롤 ── */
+  var PAGES = ['brand','location','premium','unit','guide','contact'];
+  function isPC(){ return window.innerWidth >= 1024; }
+  function mark(id){
+    $$('.nav-menu a').forEach(function(a){
+      var on = a.getAttribute('href') === '#'+id;
+      a.classList.toggle('on', on);
+      if (on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+    });
+    moveDot();
+  }
+  function go(id, jump){
+    if (PAGES.indexOf(id) < 0 || !$('#p-'+id)) return false;
+    if (isPC()){
+      $$('.page').forEach(function(p){ p.classList.toggle('active', p.id === 'p-'+id); });
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    } else {
+      var el = $('#p-'+id);
+      window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - (id==='brand'?60:56)), behavior: (reduce||jump) ? 'instant' : 'smooth' });
+    }
+    mark(id);
+    closeMenu();
+    revealNow();
+    return true;
+  }
+  $$('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href').slice(1);
+      if (go(id)){ e.preventDefault(); history.replaceState(null,'', id==='brand' ? location.pathname : '#'+id); }
+    });
+  });
+  window.addEventListener('hashchange', function(){ go(location.hash.slice(1)); });
+  window.addEventListener('resize', function(){
+    root.classList.toggle('pc', isPC());
+    if (isPC() && !$('.page.active')) { var f = $('.page'); if (f) f.classList.add('active'); }
+    moveDot();
+  });
+  if (location.hash) go(location.hash.slice(1), true);
+
+  /* ── 린의 점: 지금 보고 있는 메뉴 밑으로 ── */
+  function moveDot(){
+    var dot = $('#navDot'), on = $('.nav-menu a.on');
+    if (!dot || !on || !isPC()) return;
+    dot.style.setProperty('--x', (on.offsetLeft + on.offsetWidth/2 - 3.5) + 'px');
+    dot.classList.add('show');
+  }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(moveDot);
+
+  /* ── 햄버거 ── */
+  var burger = $('#burger'), menu = $('#navMenu');
+  function closeMenu(){ menu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); burger.setAttribute('aria-label','메뉴 열기'); }
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && menu.classList.contains('open')) { closeMenu(); burger.focus(); } });
+
+  /* ── 등장(한 번). 이미 지나친 것도 드러낸다 ── */
+  function revealNow(){
+    var limit = window.innerHeight + 60;
+    $$('.reveal:not(.in)').forEach(function(el){ var r = el.getBoundingClientRect(); if (r.width > 0 && r.top < limit) el.classList.add('in'); });
+  }
+  if ('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin:'0px 0px -8% 0px' });
+    $$('.reveal').forEach(function(el){ io.observe(el); });
+    setTimeout(revealNow, 800);
+  } else { $$('.reveal').forEach(function(el){ el.classList.add('in'); }); }
+
+  /* ── 숫자 한 번 세기 (HTML 에 최종값이 있고, 움직일 때만 0부터) ── */
+  $$('[data-count]').forEach(function(el){
+    if (reduce) return;
+    var target = +el.getAttribute('data-count'), unit = (el.querySelector('small')||{}).outerHTML || '', t0 = null;
+    function step(ts){ if (!t0) t0 = ts; var p = Math.min((ts - t0) / 1400, 1);
+      el.innerHTML = Math.round(target * (1 - Math.pow(1-p, 3))) + unit; if (p < 1) requestAnimationFrame(step); }
+    setTimeout(function(){ requestAnimationFrame(step); }, 350);
+  });
+
+  /* ── 평면 타입 탭 ── */
+  var tabs = $$('.tab');
+  function sel(tab, focus){
+    tabs.forEach(function(t){
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      var p = document.getElementById(t.getAttribute('aria-controls')); if (p) p.hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function(tab, i){
+    tab.addEventListener('click', function(){ sel(tab); });
+    tab.addEventListener('keydown', function(e){
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (e.key === 'Home') { e.preventDefault(); return sel(tabs[0], true); }
+      if (e.key === 'End') { e.preventDefault(); return sel(tabs[tabs.length-1], true); }
+      if (!d) return;
+      e.preventDefault(); sel(tabs[(i + d + tabs.length) % tabs.length], true);
+    });
+  });
+
+  /* ── E-모델하우스 VR 창 ── */
+  var dlg = $('#vrDlg'), frame = $('#vrFrame'), opener = null;
+  var TOUR = 'https://lynn.thevr.co.kr/projects/Godeok_2nd/tour/?type=';
+  $$('[data-tour]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var url = TOUR + b.getAttribute('data-tour');
+      opener = b;
+      $('#vrTitle').textContent = 'E-모델하우스 ' + b.getAttribute('data-tour-title');
+      $('#vrNew').href = url;
+      frame.src = url;
+      if (dlg.showModal) dlg.showModal(); else window.open(url, '_blank', 'noopener');
+    });
+  });
+  function closeVr(){ if (dlg.open) dlg.close(); }
+  $('#vrClose').addEventListener('click', closeVr);
+  dlg.addEventListener('click', function(e){ if (e.target === dlg) closeVr(); });
+  dlg.addEventListener('close', function(){ frame.src = 'about:blank'; if (opener) opener.focus(); });
+})();
+</script>
+
+<!-- ===== 공통 꼬리 : 순서 바꾸지 않는다 ===== -->
+<script>window.SITE = {"siteName":"평택 고덕 우미 린 더 프리미어","sourceLabel":"평택고덕우미린","phone":"1555-1087","tossId":""};</script>
+<script src="./form.js" defer></script>
+<!-- 부품(확대 갤러리): 표시가 있는 요소가 있을 때만, 필요한 순간에만 라이브러리를 불러온다. 쓰는 법은 parts.js 맨 위 -->
+<script src="./parts.js" defer></script>
+<!-- 네이버 공통 스크립트: 키가 비어 있으면 아무것도 보내지 않음 -->
+<script>window.NAVER_WA = '';</script>
+<script src="//wcs.naver.net/wcslog.js"></script>
+<script>
+  if (window.NAVER_WA && window.wcs) {
+    if (!window.wcs_add) window.wcs_add = {};
+    wcs_add['wa'] = window.NAVER_WA;
+    if (typeof wcs.inflow === 'function') wcs.inflow();
+    if (typeof wcs_do === 'function') wcs_do();
+  }
+</script>
+<!-- 광고 부정클릭 추적 -->
+<script>window.ADGUARD_SITE = '평택고덕우미린';</script>
+<script src="./adguard.js" defer></script>
+</body>
+</html>
